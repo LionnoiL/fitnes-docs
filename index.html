@@ -177,8 +177,8 @@
 </thead>
 <tbody><tr>
 <td>Операційна система</td>
-<td>Windows 10 x64 (1809+) або Ubuntu 24.04 LTS (64-розрядна)</td>
-<td>Windows 10/11 x64 або Ubuntu 24.04 LTS</td>
+<td>Windows 10 x64 (1809+), Ubuntu 24.04 LTS або Linux Mint 22.x (64-розрядні)</td>
+<td>Windows 10/11 x64, Ubuntu 24.04 LTS або Linux Mint 22.x</td>
 </tr>
 <tr>
 <td>Процесор</td>
@@ -223,10 +223,10 @@
 <li><strong>Дочекайтеся завершення</strong> (кілька хвилин). Інсталятор сам розгортає базу даних і службу — жодних питань чи налаштувань під час установки немає.</li>
 <li><strong>Готово.</strong> Браузер відкриється автоматично на адресі <code>http://localhost:8000</code>. Повна версія <strong>активується сама на 10 днів</strong> — без реєстрації, форм і введення картки.</li>
 </ol>
-<h3 id="встановлення-ubuntu">Ubuntu 24.04 LTS</h3>
-<p>Потрібна 64-розрядна Ubuntu 24.04 (або система на її основі) і права адміністратора (<code>sudo</code>).</p>
+<h3 id="встановлення-ubuntu">Ubuntu 24.04 LTS / Linux Mint 22</h3>
+<p>Потрібна 64-розрядна <strong>Ubuntu 24.04</strong> або система на її основі — зокрема <strong>Linux Mint 22.x</strong> (перевірено на 22.3), — і права адміністратора (<code>sudo</code>). Старіші версії (Ubuntu 22.04, Linux Mint 21.x) і LMDE не підтримуються.</p>
 <ol>
-<li><strong>Завантажте пакет</strong> — <a href="https://github.com/LionnoiL/fitnes-docs/releases/latest/download/fitnes_amd64.deb">fitnes_amd64.deb</a> (близько 45 МБ), або кнопкою <strong>«Завантажити для Ubuntu»</strong> на <a href="https://fitnes.in.ua">головній сторінці</a>.</li>
+<li><strong>Завантажте пакет</strong> — <a href="https://github.com/LionnoiL/fitnes-docs/releases/latest/download/fitnes_amd64.deb">fitnes_amd64.deb</a> (близько 45 МБ), або кнопкою <strong>«Завантажити для Ubuntu / Mint»</strong> на <a href="https://fitnes.in.ua">головній сторінці</a>.</li>
 <li><strong>Встановіть</strong> у терміналі (з теки, куди завантажили файл):
 <pre><code>sudo apt install ./fitnes_amd64.deb</code></pre>
 Пакет сам розгортає власну базу даних PostgreSQL і служби (<code>fitnes</code>, <code>fitnes-postgresql</code>), які запускаються разом із комп’ютером.</li>
